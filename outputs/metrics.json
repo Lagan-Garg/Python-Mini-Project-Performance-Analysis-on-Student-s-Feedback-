@@ -1,0 +1,49 @@
+{
+  "test_accuracy": 0.5933333333333334,
+  "classification_report": {
+    "Negative": {
+      "precision": 0.5131578947368421,
+      "recall": 0.38613861386138615,
+      "f1-score": 0.4406779661016949,
+      "support": 101.0
+    },
+    "Neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 35.0
+    },
+    "Positive": {
+      "precision": 0.6205357142857143,
+      "recall": 0.8475609756097561,
+      "f1-score": 0.7164948453608248,
+      "support": 164.0
+    },
+    "accuracy": 0.5933333333333334,
+    "macro avg": {
+      "precision": 0.3778978696741855,
+      "recall": 0.41123319649038076,
+      "f1-score": 0.38572427048750657,
+      "support": 300.0
+    },
+    "weighted avg": {
+      "precision": 0.5119893483709274,
+      "recall": 0.5933333333333334,
+      "f1-score": 0.5400454307181548,
+      "support": 300.0
+    }
+  },
+  "best_dev_accuracy": 0.56,
+  "dataset": {
+    "train_samples": 834,
+    "dev_samples": 200,
+    "test_samples": 300,
+    "vocab_size": 1876
+  },
+  "config": {
+    "max_len": 80,
+    "batch_size": 64,
+    "epochs": 8,
+    "lr": 0.001
+  }
+}
